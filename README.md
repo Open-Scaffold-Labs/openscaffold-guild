@@ -1,5 +1,7 @@
 # `@openscaffold/guild` (`v1.0.0`)
 
+> **Status: Partly working** (version 1.0.0, from package.json). Used by Open Landscape Architect and Open Landscape Business. Keeps data only in memory, so it is lost on restart. No proof run recorded. Version 1.0.0 has no proof record.
+
 Zero-dependency **Main Street Cooperative Engine** for Open Scaffold Labs (`Node.js >= 20`, pure ESM).
 
 Gives independent American small businesses shared regional purchasing intelligence, zero-commission local B2B discovery, and transparent Steward-Coop revenue-share accounting:
